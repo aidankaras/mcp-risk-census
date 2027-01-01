@@ -1,0 +1,47 @@
+{
+  "n_servers": 101,
+  "pct": {
+    "shell_exec": 67,
+    "eval_dynamic": 17,
+    "fs_write": 74,
+    "sql_raw": 8,
+    "outbound_http": 86,
+    "security_md": 40,
+    "path_guard": 39,
+    "input_schema": 80,
+    "auth_mentioned": 76,
+    "hardcoded_key": 1,
+    "remote": 57
+  },
+  "mean_risk": 5.03,
+  "mean_hygiene": 2.35,
+  "spearman_stars_hygiene": 0.113,
+  "spearman_stars_hygiene_p": 0.259,
+  "spearman_stars_risk": 0.035,
+  "spearman_stars_risk_p": 0.731,
+  "hygiene_above_median_stars": 2.53,
+  "hygiene_below_median_stars": 2.16,
+  "remote_without_auth_signal": 8,
+  "remote_total": 58,
+  "high_risk_low_hygiene": 7,
+  "excluding_likely_non_servers": {
+    "n_servers": 88,
+    "pct": {
+      "shell_exec": 67,
+      "eval_dynamic": 17,
+      "fs_write": 74,
+      "sql_raw": 9,
+      "outbound_http": 85,
+      "security_md": 39,
+      "path_guard": 39,
+      "input_schema": 81,
+      "auth_mentioned": 74,
+      "hardcoded_key": 1,
+      "remote": 58
+    },
+    "spearman_stars_hygiene": 0.09,
+    "spearman_stars_hygiene_p": 0.404,
+    "remote_without_auth_signal": 8,
+    "remote_total": 51
+  }
+}
